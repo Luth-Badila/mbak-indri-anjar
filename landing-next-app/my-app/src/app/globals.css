@@ -1,0 +1,15 @@
+html, body {
+  scroll-behavior: smooth;
+  font-family: 'Poppins', sans-serif;
+}
+
+.fade-section {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: opacity 1s ease, transform 1s ease;
+}
+
+.fade-section.show {
+  opacity: 1;
+  transform: translateY(0);
+}
